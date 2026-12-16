@@ -1,3 +1,6 @@
+;; `c-int-to-char' is a macro, so it must be known at compile time.
+(eval-when-compile (require 'cc-defs))
+
 (defconst jest--brackets '((?\( ?\)) (?{ ?}) (?\[ ?\]) (?< ?>)))
 (defconst jest--quotes '(?\' ?\" ?\`))
 (defconst jest--blank-line-begin "^[\t\s]*")
